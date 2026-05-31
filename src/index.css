@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Remove default scrollbar in webkit for cleaner admin sidebar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #e5e7eb;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d1d5db;
+}
+
+/* React datepicker overrides to match our design */
+.react-datepicker {
+  border: 1px solid #e5e7eb !important;
+  border-radius: 12px !important;
+  font-family: inherit !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08) !important;
+}
+.react-datepicker__header {
+  background: #fff7ed !important;
+  border-bottom: 1px solid #fed7aa !important;
+  border-radius: 12px 12px 0 0 !important;
+}
+.react-datepicker__current-month {
+  color: #c2410c !important;
+  font-weight: 600 !important;
+}
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  background: #f97316 !important;
+  border-radius: 8px !important;
+}
+.react-datepicker__day:hover {
+  background: #fed7aa !important;
+  border-radius: 8px !important;
+}
+.react-datepicker__day--disabled {
+  color: #d1d5db !important;
+}
