@@ -16,6 +16,7 @@ export default function Navbar() {
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [cartOpen, setCartOpen] = useState(false);
   const navigate = useNavigate();
+  const x = 10;
 
   const handleLogout = async () => {
     await logout();
